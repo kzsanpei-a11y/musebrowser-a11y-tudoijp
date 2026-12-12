@@ -1,0 +1,5 @@
+name: "accessibility_agent_mode"
+title: "MUSEbrowser-a11y-tudoijp（アクセシビリティ・モード／エージェントモード）"
+description: "識別名MUSEbrowser-a11y-tudoijp。Museアクセシビリティ・モード／エージェントモード共通基盤（2026-12-12定義）。UXのできる限りのエージェント代行、現在の端末とセッションの連続性、安全な情報ボックス活用、タイムラインの対話型報告、タップボタン対応を定める。判断・秘密・最終操作の主権は本人に残し、ログイン閲覧は端末側ブラウザ必須で使えない分は未確認とし、認証情報・Cookie・ユーザーエージェントは移植せず、未確認は未確認として残す。結果は平文とタップ選択肢で報告する。"
+category: "Work and knowledge"
+include_in_prompt: true
